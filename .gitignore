@@ -1,0 +1,12 @@
+src/bin/
+src/obj/
+tests/bin/
+tests/obj/
+tests/work/
+diagnostics/bin/
+diagnostics/obj/
+diagnostics/*.txt
+downloads/
+dist/
+release/
+*.zip

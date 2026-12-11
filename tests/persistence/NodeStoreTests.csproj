@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable></PropertyGroup>
+  <ItemGroup><Compile Include="../../src/NodeStore.cs" Link="NodeStore.cs"/><Compile Include="../../src/TunnelConfig.cs" Link="TunnelConfig.cs"/></ItemGroup>
+</Project>
