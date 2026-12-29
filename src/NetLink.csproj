@@ -3,11 +3,15 @@
     <OutputType>WinExe</OutputType>
     <TargetFramework>net8.0-windows</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <ApplicationManifest>app.manifest</ApplicationManifest>
-    <AssemblyName>PhoneVpn</AssemblyName>
-    <Version>1.0.3</Version>
+    <AssemblyName>NetLink</AssemblyName>
+    <RootNamespace>NetLink</RootNamespace>
+    <Version>2.0.0</Version>
+    <Product>NetLink</Product>
+    <Description>网络链路管理与多出口转发工具</Description>
     <RuntimeFrameworkVersion>8.0.28</RuntimeFrameworkVersion>
   </PropertyGroup>
 </Project>

@@ -3,10 +3,15 @@ src/obj/
 tests/bin/
 tests/obj/
 tests/work/
+tests/persistence/bin/
+tests/persistence/obj/
+tests/preview-v2.*.png
+tests/lifecycle-v2*.txt
 diagnostics/bin/
 diagnostics/obj/
 diagnostics/*.txt
 downloads/
 dist/
 release/
+/*.json
 *.zip
